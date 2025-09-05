@@ -1,3 +1,28 @@
 from django.db import models
 
-# Create your models here.
+
+class Tag(models.Model):
+    name = models.CharField(max_length=255)
+
+    def __str__(self):
+        return self.name
+
+
+class Task(models.Model):
+    content = models.TextField(default="")
+    created_datetime = models.DateTimeField(auto_now_add=True)
+    deadline = models.DateTimeField(blank=True, null=True)
+    completed = models.BooleanField(default=False)
+    tags = models.ManyToManyField(
+        Tag,
+        related_name="tasks"
+    )
+
+    class Meta:
+        ordering = [
+            "completed",
+            "-created_datetime"
+        ]
+
+    def __str__(self):
+        return f"{self.content} {self.created_datetime}"
