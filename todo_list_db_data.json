@@ -1,0 +1,67 @@
+[
+  {
+    "model": "manager_app.tag",
+    "pk": 1,
+    "fields": {
+      "name": "Work"
+    }
+  },
+  {
+    "model": "manager_app.tag",
+    "pk": 2,
+    "fields": {
+      "name": "Personal"
+    }
+  },
+  {
+    "model": "manager_app.tag",
+    "pk": 3,
+    "fields": {
+      "name": "Shopping"
+    }
+  },
+  {
+    "model": "manager_app.task",
+    "pk": 1,
+    "fields": {
+      "content": "Finish the Django todo-list project",
+      "created_datetime": "2025-09-05T13:00:00Z",
+      "deadline": "2025-09-07T17:00:00Z",
+      "completed": false,
+      "tags": [1, 2]
+    }
+  },
+  {
+    "model": "manager_app.task",
+    "pk": 2,
+    "fields": {
+      "content": "Buy groceries for dinner",
+      "created_datetime": "2025-09-04T10:30:00Z",
+      "deadline": null,
+      "completed": false,
+      "tags": [3]
+    }
+  },
+  {
+    "model": "manager_app.task",
+    "pk": 3,
+    "fields": {
+      "content": "Read a chapter of a book",
+      "created_datetime": "2025-09-03T20:00:00Z",
+      "deadline": null,
+      "completed": true,
+      "tags": [2]
+    }
+  },
+  {
+    "model": "manager_app.task",
+    "pk": 4,
+    "fields": {
+      "content": "Fix the syntax error in settings.py",
+      "created_datetime": "2025-09-05T14:00:00Z",
+      "deadline": null,
+      "completed": true,
+      "tags": [1]
+    }
+  }
+]
